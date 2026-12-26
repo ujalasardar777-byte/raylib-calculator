@@ -1,0 +1,1 @@
+g++ calculator.cpp -o calculator.exe -lraylib -lopengl32 -lgdi32 -lwinmm && calculator.exe
